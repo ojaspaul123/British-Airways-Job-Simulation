@@ -1,0 +1,14 @@
+# Datasets & Forage templates (excluded from version control)
+*.csv
+*.xlsx
+*.pptx
+results.json
+
+# Jupyter & Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
